@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak — SMA Negeri 8 Surabaya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo-sman8.png" alt="Logo SMAN 8 Surabaya" class="brand-logo" />
+        <div class="brand-text">
+          <strong>SMA NEGERI 8 SURABAYA</strong>
+          <span>Kearifan Lokal & Berbudaya Religius</span>
+        </div>
+      </a>
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil &amp; Visi Misi</a></li>
+          <li><a href="index.html#program">Program</a></li>
+          <li><a href="prestasi.html">Prestasi &amp; Berita</a></li>
+          <li><a href="kontak.html" class="active">Kontak</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="kontak.html" class="btn btn-secondary btn-sm">Info SPMB</a>
+        <button id="hamburgerBtn" class="hamburger" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer">
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil &amp; Visi Misi</a></li>
+        <li><a href="index.html#program">Program Unggulan</a></li>
+        <li><a href="prestasi.html">Prestasi &amp; Berita</a></li>
+        <li><a href="kontak.html" class="active">Kontak</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="pill pill-darkglass">Hubungi Kami</span>
+        <h1>Kontak &amp; Layanan Informasi Resmi</h1>
+        <p>Sampaikan pertanyaan seputar SPMB, layanan akademik, atau kerja sama sekolah.</p>
+      </div>
+    </section>
+
+    <section class="section section-subtle">
+      <div class="container kontak-grid">
+        <div class="info-stack">
+          <div class="info-card">
+            <small>Alamat Sekolah</small>
+            <p>Jl. Sultan Iskandar Muda No. 42, Surabaya 60155, Jawa Timur</p>
+          </div>
+          <div class="info-card">
+            <small>Telepon Resmi</small>
+            <p>+62 31-329-1732</p>
+          </div>
+          <div class="info-card">
+            <small>Email Resmi</small>
+            <p>sman8okesby@gmail.com</p>
+          </div>
+          <div class="info-card">
+            <small>Jam Operasional</small>
+            <p>Senin – Jumat, 07:00 – 15:30 WIB</p>
+          </div>
+        </div>
+
+        <form id="contactForm" class="form-card">
+          <h3>Kirim Pesan atau Aspirasi</h3>
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input id="nama" type="text" class="form-control" placeholder="Masukkan nama lengkap..." required />
+          </div>
+          <div class="form-group">
+            <label for="kontak">Email / No. WhatsApp</label>
+            <input id="kontak" type="text" class="form-control" placeholder="email@contoh.com / 0812..." required />
+          </div>
+          <div class="form-group">
+            <label for="topik">Topik Layanan</label>
+            <select id="topik" class="form-control" required>
+              <option value="">Pilih topik layanan...</option>
+              <option value="spmb">Informasi SPMB 2026</option>
+              <option value="akademik">Layanan Akademik</option>
+              <option value="kerjasama">Kerja Sama / Umum</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="pesan">Pesan / Pertanyaan</label>
+            <textarea id="pesan" rows="4" class="form-control" placeholder="Tulis pesan Anda..." required></textarea>
+          </div>
+          <label class="form-check">
+            <input type="checkbox" required />
+            <span>Saya menyetujui data digunakan untuk keperluan layanan informasi SMAN 8 Surabaya.</span>
+          </label>
+          <button type="submit" class="btn btn-primary">Kirim Pesan Sekarang →</button>
+          <div id="formStatus" class="form-status" role="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>SMA NEGERI 8 SURABAYA</h4>
+          <p>Sekolah berbasis kearifan lokal dan berbudaya religius. Terakreditasi A (Unggul) dengan nilai 94. NPSN
+            20532262.</p>
+          <p style="margin-top:10px;color:#ffd700;font-size:13px;">Instagram: @officialsmanegeri8surabaya</p>
+        </div>
+        <div>
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil &amp; Visi Misi</a></li>
+            <li><a href="index.html#program">Program Unggulan</a></li>
+            <li><a href="prestasi.html">Prestasi &amp; Berita</a></li>
+            <li><a href="kontak.html">Kontak Resmi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Program</h4>
+          <ul>
+            <li><a href="profil.html">Kurikulum Deep Learning</a></li>
+            <li><a href="profil.html">Double Track Mandiri</a></li>
+            <li><a href="prestasi.html">Ekstrakurikuler &amp; Olahraga</a></li>
+            <li><a href="profil.html">Komunitas Belajar</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Kontak Resmi</h4>
+          <ul>
+            <li>Jl. Sultan Iskandar Muda No. 42, Surabaya 60155</li>
+            <li>+62 31-329-1732</li>
+            <li>sman8okesby@gmail.com</li>
+            <li>Senin - Jumat, 07:00 - 15:30 WIB</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 SMA Negeri 8 Surabaya. Seluruh hak cipta dilindungi.</span>
+        <span>SMAN 8 SURABAYA | TERAKREDITASI A</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
